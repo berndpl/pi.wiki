@@ -1,8 +1,6 @@
-### On boot
-
 `sudo crontab -e`
 
-Add…
+### On boot
 
 `@reboot /usr/bin/python /home/pi/pi/display/display $(/home/pi/pi/timestamp)`
 
