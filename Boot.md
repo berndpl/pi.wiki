@@ -6,6 +6,6 @@ Add…
 
 `@reboot /usr/bin/python /home/pi/pi/display/display $(/home/pi/pi/timestamp)`
 
-_Every minute_
+### Launch _Every minute_
 
 `* * * * * /usr/bin/python /home/pi/pi/display/display $(/home/pi/pi/timestamp)`
