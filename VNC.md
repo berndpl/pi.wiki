@@ -4,7 +4,7 @@
 
 `sudo vncpasswd -service`
 
-`sudo vim /etc/vnc/config.d/common.custom —— Add "Authentication=VncAuth"`
+`sudo vim /etc/vnc/config.d/common.custom` Add `Authentication=VncAuth`
 
 `sudo systemctl restart vncserver-x11-serviced`
 
