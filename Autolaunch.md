@@ -8,4 +8,4 @@
 
 `* * * * * /usr/bin/python /home/pi/pi/display/display $(/home/pi/pi/timestamp)`
 
-`* * * * * /usr/bin/python /home/pi/pi/log-battery`
+`* * * * * /home/pi/pi/log-battery`
