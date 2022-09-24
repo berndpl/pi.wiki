@@ -1,4 +1,4 @@
-### Launch on boot
+### On boot
 
 `sudo crontab -e`
 
@@ -6,6 +6,6 @@ Add…
 
 `@reboot /usr/bin/python /home/pi/pi/display/display $(/home/pi/pi/timestamp)`
 
-### Launch _Every minute_
+### Every minute
 
 `* * * * * /usr/bin/python /home/pi/pi/display/display $(/home/pi/pi/timestamp)`
