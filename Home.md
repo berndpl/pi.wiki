@@ -11,3 +11,10 @@ http://alpha.local:8765
 List open ports
 
 `netstat -lnt`
+
+## Allow accessing scripts across system
+
+Add folders to .bashrc
+
+export PATH=$PATH:~/pi/display
+export PATH=$PATH:~/pi
