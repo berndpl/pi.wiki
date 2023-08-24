@@ -1,5 +1,8 @@
-Rpi
-nano ~/.ssh/authorized_keys
+### Local
 
-add from local machine 
-~/.ssh/id_rsa.pub
+1. Generate keys `ssh-keygen`
+2. Copy key from `~/.ssh/id_rsa.pub`
+
+### Rpi
+
+1. Paste public key to `nano ~/.ssh/authorized_keys`
